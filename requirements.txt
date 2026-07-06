@@ -1,0 +1,4 @@
+streamlit
+# Add any other libraries you import in app.py or database.py here, for example:
+# pandas
+# matplotlib
